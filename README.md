@@ -73,8 +73,7 @@ Currently exploring how intelligent software can interact with real-world hardwa
 
 I'm always interested in collaborating on interesting engineering projects, research and hardware experiments.
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/kiransaju11)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kiran-saju-2b9ba9317/)
 
 ---
 
